@@ -1,0 +1,99 @@
+{
+  "cars": {
+    "V1": {
+      "energy": [
+        9,
+        10
+      ],
+      "capacity": 14,
+      "departure": 7,
+      "minimum": 6,
+      "switchWait": 1
+    },
+    "V2": {
+      "energy": [
+        5,
+        6
+      ],
+      "capacity": 11,
+      "departure": 10,
+      "minimum": 3,
+      "switchWait": 2
+    }
+  },
+  "bids": [
+    {
+      "window": [
+        4,
+        6
+      ],
+      "up": 3,
+      "down": 3,
+      "duration": 1
+    },
+    {
+      "window": [
+        6,
+        8
+      ],
+      "up": 3,
+      "down": 2,
+      "duration": 1
+    }
+  ],
+  "events": [
+    {
+      "device": "V1",
+      "kind": "paired",
+      "at": 3
+    },
+    {
+      "device": "V2",
+      "kind": "accepted",
+      "at": 4,
+      "direction": "both"
+    },
+    {
+      "device": "V1",
+      "kind": "enabled",
+      "at": 4,
+      "direction": "both"
+    },
+    {
+      "device": "grid",
+      "kind": "call",
+      "direction": "up",
+      "span": [
+        4,
+        5
+      ]
+    },
+    {
+      "device": "V1",
+      "kind": "power",
+      "span": [
+        4,
+        5
+      ],
+      "base": -1,
+      "actual": 2
+    },
+    {
+      "device": "V1",
+      "kind": "earlier-departure",
+      "at": 5,
+      "newTime": 6
+    },
+    {
+      "device": "V2",
+      "kind": "paired",
+      "at": 6
+    },
+    {
+      "device": "V2",
+      "kind": "enabled",
+      "at": 7,
+      "direction": "down"
+    }
+  ]
+}
